@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>iinze0</title>
-<meta name="description" content="T-Embed guide and Keylab keyboard configurator.">
+<meta name="description" content="All iinze0 projects with a web page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0a0a0c;
-    --card: #141418;
-    --border: #2a2a32;
+    --bg: #0c0716;
+    --card: #150d27;
+    --border: #35235c;
     --text: #f0f0f2;
-    --muted: #8a8a96;
-    --accent: #f5c518;
-    --accent-dim: #c9a012;
+    --muted: #a99bc4;
+    --accent: #a855f7;
+    --accent-dim: #7c3aed;
   }
   * { box-sizing: border-box; }
   body {
@@ -26,28 +26,28 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     font-family: 'Instrument Sans', system-ui, sans-serif;
     background: var(--bg);
     color: var(--text);
     padding: 40px 20px;
     position: relative;
-    overflow: hidden;
+    overflow-x: hidden;
   }
   body::before {
     content: '';
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(245,197,24,0.08), transparent),
-      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(100,100,255,0.04), transparent);
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(168,85,247,0.18), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(124,58,237,0.10), transparent);
     pointer-events: none;
   }
   .wrap {
     position: relative;
     z-index: 1;
     width: 100%;
-    max-width: 720px;
+    max-width: 960px;
     text-align: center;
   }
   .mark {
@@ -70,7 +70,7 @@
     letter-spacing: -0.02em;
   }
   .sub {
-    margin: 6px 0 40px;
+    margin: 6px 0 0;
     color: var(--muted);
     font-size: 0.95rem;
   }
@@ -106,7 +106,7 @@
     transition: opacity .2s;
   }
   a.card:hover {
-    border-color: #3a3a44;
+    border-color: #7c3aed;
     transform: translateY(-4px);
     box-shadow: 0 16px 40px rgba(0,0,0,0.4);
   }
@@ -137,12 +137,16 @@
     color: var(--accent);
     font-weight: 500;
   }
+  section h3 { margin: 40px 0 14px; text-align: left; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  a.card { padding: 24px 22px; }
+  a.card h2 { font-size: 1.25rem; }
+  .arrow { margin-top: auto; padding-top: 16px; }
   footer {
     margin-top: 56px;
     font-size: 0.8rem;
-    color: #555;
+    color: #8d77b8;
   }
-  footer a { color: #777; text-decoration: none; }
+  footer a { color: #c084fc; text-decoration: none; }
   footer a:hover { color: var(--accent); }
 </style>
 </head>
@@ -150,20 +154,106 @@
   <div class="wrap">
     <div class="mark"><span class="mark-dot"></span><h1>iinze0</h1></div>
     <p class="sub">Choose a project</p>
-    <div class="cards">
-      <a class="card" href="tembed/">
-        <span class="tag">Hardware</span>
-        <h2>T-Embed</h2>
-        <p>Guide for the LilyGO T-Embed CC1101 and Plus. Install, remote, antennas, firmware.</p>
-        <span class="arrow">Open guide →</span>
-      </a>
-      <a class="card" href="keylab/">
-        <span class="tag">Software</span>
-        <h2>Keylab</h2>
-        <p>Configure Attack Shark, Akko, Epomaker and other ROYUAN keyboards in the browser.</p>
-        <span class="arrow">Open configurator →</span>
-      </a>
-    </div>
+    <section>
+      <h3>Hardware and keyboards</h3>
+      <div class="cards">
+        <a class="card" href="tembed/">
+          <h2>T-Embed</h2>
+          <p>Guide for the LilyGO T-Embed CC1101 and Plus. Install, remote, antennas, firmware.</p>
+          <span class="arrow">Open guide →</span>
+        </a>
+        <a class="card" href="keylab/">
+          <h2>Keylab</h2>
+          <p>Configure Attack Shark, Akko, Epomaker and other ROYUAN keyboards in the browser.</p>
+          <span class="arrow">Open configurator →</span>
+        </a>
+        <a class="card" href="wootility-style-keyboard-config/">
+          <h2>Wootility-style Config</h2>
+          <p>Web UI prototype for ROYUAN / sharkfin keyboards.</p>
+          <span class="arrow">Open prototype →</span>
+        </a>
+        <a class="card" href="openmouse/">
+          <h2>OpenMouse Control</h2>
+          <p>Browser control panel for supported gaming mice.</p>
+          <span class="arrow">Open panel →</span>
+        </a>
+        <a class="card" href="wavecalc/">
+          <h2>WaveCalc</h2>
+          <p>Antenna length and frequency calculator for Sub-GHz / RF.</p>
+          <span class="arrow">Open calculator →</span>
+        </a>
+      </div>
+    </section>
+    <section>
+      <h3>Documents and data</h3>
+      <div class="cards">
+        <a class="card" href="localpdf/">
+          <h2>LocalPDF</h2>
+          <p>Merge, split and rotate PDFs entirely in the browser.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="invoiceextract/">
+          <h2>InvoiceExtract</h2>
+          <p>Pull vendor, date and total out of invoices and receipts, then export CSV.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="shottable/">
+          <h2>ShotTable</h2>
+          <p>Turn a screenshot of a table into an editable grid and CSV.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="listclean/">
+          <h2>listclean</h2>
+          <p>Clean a messy list into names, phones, emails and dates.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="matchledger/">
+          <h2>matchledger</h2>
+          <p>Match purchase orders, invoices and payments.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="filename/">
+          <h2>filename</h2>
+          <p>Preview bulk renames and copy the bash script.</p>
+          <span class="arrow">Open →</span>
+        </a>
+      </div>
+    </section>
+    <section>
+      <h3>Work and workflow</h3>
+      <div class="cards">
+        <a class="card" href="weeksheet/">
+          <h2>weeksheet</h2>
+          <p>One place for weekly numbers across dashboards.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="syncsheet/">
+          <h2>syncsheet</h2>
+          <p>Checklist for updating the same item in several places.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="portalhelper/">
+          <h2>portalhelper</h2>
+          <p>Checklist for repetitive vendor-portal tasks.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="meetnotes/">
+          <h2>meetnotes</h2>
+          <p>Turn meeting notes into action items and a follow-up email.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="shiplog/">
+          <h2>ShipLog</h2>
+          <p>Turn a git log into a plain "what I shipped" post.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card" href="paynudge-site/">
+          <h2>DueNudge</h2>
+          <p>Friendly reminders for late invoices. Coming soon, waitlist open.</p>
+          <span class="arrow">See the page →</span>
+        </a>
+      </div>
+    </section>
     <footer>Finland · <a href="https://github.com/iinze0">GitHub</a></footer>
   </div>
 </body>
